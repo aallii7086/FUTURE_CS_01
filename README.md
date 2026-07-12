@@ -92,7 +92,9 @@ Evidence collected includes:
 
 ## Repository Structure
 
-```
+## Repository Structure
+
+```text
 FUTURE_CS_01/
 │
 ├── evidence/
@@ -102,12 +104,11 @@ FUTURE_CS_01/
 │   └── zap/
 │
 ├── report/
-│   └── Web_Application_Security_Assessment_Report.pdf
+│   ├── FUTURE_CS_01_Report.md
+│   └── FUTURE_CS_01_Report.pdf
 │
 └── README.md
 ```
-
----
 
 ## Author
 
