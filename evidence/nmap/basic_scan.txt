@@ -1,0 +1,24 @@
+# Nmap 7.99 scan initiated Sun Jul  5 07:14:46 2026 as: /usr/lib/nmap/nmap --privileged -sV --top-ports 100 -oN basic_scan.txt demo.owasp-juice.shop
+Warning: 81.169.145.156 giving up on port because retransmission cap hit (10).
+Nmap scan report for demo.owasp-juice.shop (81.169.145.156)
+Host is up (0.24s latency).
+Other addresses for demo.owasp-juice.shop (not scanned): 2a01:238:20a:202:1156::
+rDNS record for 81.169.145.156: w9c.rzone.de
+Not shown: 88 closed tcp ports (reset)
+PORT     STATE    SERVICE      VERSION
+21/tcp   open     ftp          ftpd.bin round-robin file server 3.4.0r16
+37/tcp   filtered time
+80/tcp   open     http-proxy   F5 BIG-IP load balancer http proxy
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+179/tcp  filtered bgp
+443/tcp  open     ssl/http     Apache httpd 2.4.68 ((Unix))
+445/tcp  filtered microsoft-ds
+1026/tcp filtered LSA-or-nterm
+1755/tcp filtered wms
+8080/tcp open     http-proxy   F5 BIG-IP load balancer http proxy
+9100/tcp filtered jetdirect
+Service Info: Device: load balancer
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Jul  5 07:18:37 2026 -- 1 IP address (1 host up) scanned in 231.10 seconds
