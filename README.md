@@ -93,7 +93,6 @@ Evidence collected includes:
 
 ---
 
-## Repository Structure
 
 ## Repository Structure
 
