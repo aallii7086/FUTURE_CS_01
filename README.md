@@ -1,5 +1,10 @@
 # FUTURE_CS_01 - Web Application Security Assessment
 
+![Platform](https://img.shields.io/badge/Platform-Kali_Linux-blue)
+![OWASP ZAP](https://img.shields.io/badge/OWASP-ZAP-red)
+![Nmap](https://img.shields.io/badge/Nmap-Network_Scanner-green)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
 ## Overview
 
 This project was completed as part of the **Future Interns Cyber Security Internship (Task 01)**.
@@ -7,8 +12,6 @@ This project was completed as part of the **Future Interns Cyber Security Intern
 The objective of this assessment was to perform a **passive, non-destructive security assessment** on the OWASP Juice Shop demo application using industry-standard tools.
 
 No exploitation, brute-force attacks, or destructive testing were performed during this assessment.
-
----
 
 ## Target
 
